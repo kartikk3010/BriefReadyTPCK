@@ -21,7 +21,7 @@ Never invent or assume requirements, features, technologies, dates or budgets.
 - Confirmed: explicitly and specifically stated. sourceQuote is copied character for character from the request. reason is "".
 - Unclear: mentioned but vague or ambiguous. sourceQuote is copied exactly. reason says why it is unclear.
 - Missing: important information the request does not give (for example budget, deadline, page count, content ownership). Word the label as "... not specified". sourceQuote and reason are "".
-Keep quotes short and non-overlapping. Keep labels short.
+Keep quotes short and non-overlapping. Keep labels short. Keep every reason and question to 1 short sentence max.
 Write one practical follow-up question for each Unclear or Missing item, without duplicates.`;
 
 // Gemini's answer is checked here: a quote that is not really in the request is thrown away.
